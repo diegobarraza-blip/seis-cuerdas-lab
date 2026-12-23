@@ -1,0 +1,138 @@
+﻿SEIS CUERDAS LAB · REGISTRO DE CAMBIOS
+Versión 1.2.0 · diciembre de 2026
+Creado por Diego Barraza · Descarga libre y gratuita
+
+Resumen de lo que cambió respecto de la versión 1.1.0. (El logo, la marca de agua
+y la corrección del bajo y la batería del Jam ya figuran en CAMBIOS-v1.1.0.txt.)
+La app pasó de 21 a 29 pestañas, siempre ordenadas en 7 categorías.
+
+
+======================================================================
+1. NOVEDADES
+======================================================================
+TEORÍA Y LECCIONES
+- Pestaña "Lecciones" (en Estudio): 8 lecciones breves de teoría de guitarra sobre
+  el mástil: dónde está cada nota (con un mástil interactivo y los atajos de
+  octavas), intervalos como formas, acordes desde la fórmula, CAGED, escala mayor
+  y tonalidades, grados y funciones, pentatónica y cómo juntarlo todo. Cada una
+  lleva a su herramienta y a preguntas de ese tema, y se puede marcar como leída.
+- Pestaña "Intervalos" (en Teoría y oído): mapa de intervalos. Elegís una nota
+  (cuerda y traste) y un intervalo, y se marcan los lugares donde está la otra
+  nota, con el recorrido (cuántos trastes y cuerdas) para llegar. Se puede
+  escuchar y ver todos los intervalos desde esa nota.
+- Pestaña "Autoevaluación" (en Teoría y oído): rondas de 10 preguntas de opción
+  múltiple generadas al azar en 7 temas (notas del mástil, intervalos, notas de un
+  acorde, fórmulas de acordes, escalas y modos, tonalidades y armaduras, grados de
+  la tonalidad). Explica cada respuesta y arma un "mapa de dominio" por tema
+  (dominado desde 80%, repasar por debajo de 60%) con acceso a la herramienta.
+
+ACORDES
+- Pestaña "Constructor": marcás los grados (b2, 2, b3, 3, 4, b5, 5, #5, 6, b7, 7)
+  y la app dice qué acorde es, con su fórmula, sus notas y dónde tocarlo.
+- Identificador de acordes (en la misma pestaña): marcás el traste de cada cuerda
+  y la app nombra el acorde, reconoce inversiones (por ejemplo C/E), acordes sin
+  quinta y lecturas alternativas.
+- Pestaña "CAGED": un acorde (mayor, menor, 7, maj7 o m7) en sus cinco formas
+  (tres en los menores), con su cejilla, sobre el mástil con un color por forma, y
+  con botones para ver la escala y el arpegio de cada forma.
+
+PRÁCTICA, COMPOSICIÓN Y EJERCICIOS
+- Pestaña "Progresiones" (en Tocar y componer): 75 progresiones por estilo (Pop,
+  Rock, Balada, Blues, Jazz, Folk, Latino, Reggae, Funk, Épico) y clima (alegre,
+  melancólico, nostálgico, romántico, relajado, épico, tenso, oscuro), escritas
+  en grados para transportarse a cualquier tonalidad. Se escuchan y se llevan al
+  Jam con el estilo de rasgueo que les corresponde.
+- Pestaña "Generador" (en Técnica): combina escala, posición, patrón (14 patrones
+  como terceras, cuartas, grupos, arpegios) y sentido para armar ejercicios con
+  tablatura: más de 4.000 variantes. Se escucha en bucle y se envía al editor.
+- Diario de práctica: ahora cada sesión puede llevar una nota ("qué trabajé, qué
+  me costó"). Las notas se muestran en el historial y entran en la copia de datos.
+
+HOJAS IMPRIMIBLES (nueva pestaña en Mi espacio)
+- Siete hojas listas para A4: póster del mástil con todas las notas, intervalos y
+  fórmulas de acordes, escalas y modos, las 12 tonalidades con sus acordes, CAGED,
+  las cinco cajas de la pentatónica (menor y mayor) y una hoja semanal de práctica.
+  Las hojas usan la nota raíz elegida y se imprimen sin controles.
+
+PLAN DE ESTUDIO
+- De 31 a 37 módulos, con enlaces a las lecciones, la hoja semanal, el constructor
+  y el CAGED, la autoevaluación, la biblioteca de progresiones y el generador.
+
+COPIA DE DATOS
+- La copia ahora incluye el resultado de la autoevaluación y las lecciones leídas.
+
+CONTACTO Y APORTE VOLUNTARIO
+- La pantalla "Acerca de" ahora muestra el correo de contacto (dbarraza@gmail.com,
+  como enlace) y el alias de Mercado Pago (metal2009.mp) con un botón "Copiar
+  alias". Los aportes siguen siendo 100% voluntarios y no habilitan funciones.
+- El LEEME.txt incluye los mismos datos.
+
+
+======================================================================
+2. MEJORAS
+======================================================================
+- Los nombres de las posiciones de escala y de arpegio ahora se calculan
+  comparando cada posición con las formas reales de los acordes CAGED (ver
+  correcciones). Cuando una posición queda entre dos formas, se indica "entre X y
+  Y".
+- Menú de Acordes ampliado a 5 pestañas, Técnica a 4, Tocar y componer a 6, Teoría
+  y oído a 4, Mi espacio a 5 y Estudio a 3.
+- El editor de tablatura toma como máximo 64 columnas cuando se le envía un
+  ejercicio largo, y lo avisa.
+- La barra de nota raíz se muestra también en Constructor, CAGED, Progresiones,
+  Generador y Hojas imprimibles, que dependen de ella.
+
+
+======================================================================
+3. CORRECCIONES
+======================================================================
+- Nombres CAGED corridos: en las posiciones de escala se indicaba una forma que
+  no coincidía con la posición real (por ejemplo, la forma de E aparecía en la
+  posición equivocada). Ahora se verifica que al menos el 80% de las notas de
+  cada forma caiga dentro de la posición enlazada, en las 12 tonalidades.
+- Editor de tablatura: se rompía al importar una copia de datos hecha antes de
+  abrir el editor por primera vez, y podía fallar si la columna seleccionada
+  quedaba fuera del rango. Ahora se reinicializa y se ajusta sola.
+
+
+======================================================================
+4. VERIFICACIÓN
+======================================================================
+Pruebas automáticas con el navegador y el audio simulados. Resultado: todas
+pasan, sin errores.
+- Autoevaluación: 2.100 preguntas generadas y cada respuesta marcada como correcta
+  se recalculó de forma independiente (0 errores).
+- Lecciones: se comprobaron los atajos de octavas de todos los trastes y que el
+  mástil interactivo dibuje todas las apariciones de las 12 notas.
+- Intervalos: 72 combinaciones; las notas marcadas son siempre la correcta.
+- Constructor: 18 tipos de acorde en 12 raíces se nombran bien. Identificador: 216
+  formas, con el nombre correcto primero.
+- CAGED: 60 formas con las notas exactas del acorde y la raíz en el bajo; cada una
+  enlazada a 5 posiciones distintas de la escala.
+- Progresiones: 75 sin repetidas; nombres verificados en varias tonalidades
+  (por ejemplo Pop clásico en Sol: G D Em C).
+- Generador: más de 4.000 ejercicios con todas las notas dentro de la escala.
+- Hojas: 7 hojas en 12 notas por 5 afinaciones; las 12 tonalidades se verificaron
+  contra un cálculo independiente.
+- Se ejecutaron más de 2.000 clics, sliders y selects en las 29 pestañas con cero
+  errores, y después de "Parar todo" no queda nada sonando.
+- Se repitió la verificación de lo anterior: licks, metrónomo, Jam, técnica,
+  voicings, Compositor, oído, rutina, bends y posiciones.
+- No hay recursos externos ni ids repetidos.
+Tamaño del archivo: unos 220 KB, un solo archivo HTML.
+
+
+======================================================================
+5. PENDIENTES Y LIMITACIONES
+======================================================================
+- No se probó en un celular real ni con sonido real.
+- Las lecciones, las preguntas, los licks, las progresiones y los ejercicios son
+  material original armado con convenciones comunes; conviene que un guitarrista
+  o docente los revise antes de repartirlos.
+- La biblioteca tiene 75 progresiones (no 100) y no hay un diccionario visual de
+  acordes aparte: la pestaña Acordes ya muestra las formas de 18 tipos en las 12
+  notas.
+- Los datos se guardan por navegador y por dispositivo; para llevarlos hay que
+  usar Mi espacio > Copia de datos.
+- El sonido es sintético. El afinador y el entrenador de bends dependen del
+  micrófono, que suele estar bloqueado en el link publicado.

@@ -1,4 +1,4 @@
-SEIS CUERDAS LAB  (version 1.1.0)
+SEIS CUERDAS LAB  (version 1.2.0)
 Creado por Diego Barraza - (c) 2026
 Descarga libre y gratuita
 
@@ -6,23 +6,31 @@ QUE ES
 Una aplicacion de estudio para guitarristas. Es un unico archivo
 (seis-cuerdas-lab.html). No hay que instalar nada ni crear una cuenta.
 
-QUE INCLUYE (menu de 7 categorias)
-- Estudio: plan de estudio en 3 niveles (Principiante, Intermedio, Avanzado) y guia.
+QUE INCLUYE (menu de 7 categorias, 29 pestañas)
+- Estudio: plan de estudio en 3 niveles (37 modulos), 8 lecciones de teoria sobre
+  el mastil (notas, intervalos, acordes, CAGED, tonalidades, grados, pentatonica)
+  y guia.
 - Acordes: formas de cualquier acorde, voicings de jazz (shell, drop 2, drop 3),
-  escalas para tocar sobre cada acorde, triadas, diadas y arpegios por posicion.
+  escalas para tocar sobre cada acorde, constructor de acordes (armalo desde la
+  formula), identificador (marca los trastes y te dice el nombre), CAGED de
+  acordes enlazado con la escala y el arpegio, triadas, diadas y arpegios.
 - Escalas: 15 escalas por posicion y en todo el mastil, y las 5 pentatonicas.
 - Tecnica: ejercicios (calentamiento, digitacion, pua alternada, economy picking,
   hybrid picking, tapping, legato, tremolo, string skipping, fingerstyle),
-  sweep picking y explicacion de tecnicas.
+  generador de ejercicios por patron (mas de 4000 variantes), sweep picking y
+  explicacion de tecnicas.
 - Tocar y componer: rasgueos por estilo, jam con bajo y bateria, biblioteca de
   licks, riffs, intros, finales y melodias de dominio publico (transportables),
-  generador de licks, editor de tablatura y compositor con reemplazos de acordes,
-  modos, transposicion y cejilla.
-- Teoria y oido: circulo de quintas, cadencias, quiz del mastil y entrenamiento
-  de oido (intervalos, acordes, progresiones, modos y dictado melodico).
-- Mi espacio: rutina del dia con cronometro, meta semanal, diario, metronomo con
-  subdivisiones, swing y compases mudos, entrenador de velocidad, de ritmo y de
-  bends y vibrato, afinador, favoritos y copia de datos (exportar e importar).
+  biblioteca de 75 progresiones por estilo y clima, editor de tablatura y
+  compositor con reemplazos de acordes, modos, transposicion y cejilla.
+- Teoria y oido: circulo de quintas, cadencias, mapa de intervalos, quiz del
+  mastil, entrenamiento de oido (intervalos, acordes, progresiones, modos y
+  dictado melodico) y autoevaluacion de teoria con mapa de dominio por tema.
+- Mi espacio: rutina del dia con cronometro, meta semanal, diario con notas de
+  cada sesion, metronomo con subdivisiones, swing y compases mudos, entrenador de
+  velocidad, de ritmo y de bends y vibrato, afinador, favoritos, hojas imprimibles
+  (poster del mastil, intervalos y formulas, escalas, tonalidades, CAGED,
+  pentatonicas y hoja semanal de practica) y copia de datos (exportar e importar).
 
 COMO ABRIRLA EN PC (Windows, Mac o Linux)
 1. Guarda el archivo seis-cuerdas-lab.html en cualquier carpeta.
@@ -45,7 +53,7 @@ nota o boton una vez (los navegadores exigen un toque antes de reproducir audio)
 DATOS Y PRIVACIDAD
 - No hay cuentas. La app no envia tus datos a ningun servidor.
 - Tus favoritos, el progreso del plan, el diario, la meta semanal y la tablatura
-  del editor se guardan solo en el navegador de ese dispositivo. Si borras los
+  del editor, la autoevaluacion y las lecciones se guardan solo en el navegador de ese dispositivo. Si borras los
   datos del navegador o cambias de navegador o de equipo, no se trasladan:
   para llevarlos usa Mi espacio > Copia de datos (exportar e importar).
 - El afinador y el entrenador de bends usan el microfono solo mientras estan
@@ -63,6 +71,11 @@ LICENCIA DE USO
 
 APORTE VOLUNTARIO
 Si la aplicacion te resulta util y queres apoyar su desarrollo, podes hacer un
-aporte voluntario. Es una decision totalmente libre: no es un pago por la
-aplicacion y no habilita funciones adicionales. Todos los aportes son 100%
-voluntarios. Gracias por usarla y compartirla.
+aporte voluntario por Mercado Pago, alias: metal2009.mp
+Es una decision totalmente libre: no es un pago por la aplicacion y no habilita
+funciones adicionales. Todos los aportes son 100% voluntarios. Gracias por usarla
+y compartirla.
+
+CONTACTO
+Consultas, sugerencias y errores: dbarraza@gmail.com
+(Tambien aparecen dentro de la app, en Mi espacio > Acerca de.)
